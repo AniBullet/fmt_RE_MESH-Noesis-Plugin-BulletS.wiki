@@ -34,7 +34,7 @@ https://github.com/AniBullet/fmt_RE_MESH-Noesis-Plugin-BulletS
 https://github.com/dtlnor/MonsterHunterWildsModding/wiki/Tool-Collection
 
 ***
-# 简单步骤mew  
+# 简单步骤  
 ## 数据  
 1.	打开 ree-pak-rs.exe，选择绿色框内list，推荐暂用STM_Beta    
  
