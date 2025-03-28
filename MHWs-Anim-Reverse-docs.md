@@ -2,6 +2,24 @@
   
 **本文档仅做学习交流使用，请于下载24小时内删除，**  
 **资源均来源网络，任何风险请自行负责，自行承担。**  
+
+# 文件说明
+[BsReverseAnimTools.ms](https://github.com/AniBullet/fmt_RE_MESH-Noesis-Plugin-BulletS/blob/main/BsReverseAnimTools.ms)  
+3dsMax 脚本，用来导入导出动画  
+
+[fmt_RE_Motion_OBT.py](https://github.com/AniBullet/fmt_RE_MESH-Noesis-Plugin-BulletS/blob/main/fmt_RE_Motion_OBT.py)  
+Noesis 脚本，OBT：Open Beta Test，指怪猎荒野公测版格式  
+  
+[fmt_RE_Motion_OBT_AutoLoad.py](https://github.com/AniBullet/fmt_RE_MESH-Noesis-Plugin-BulletS/blob/main/fmt_RE_Motion_OBT_AutoLoad.py)  
+同上，但是会自动加载所有动作，方便分离导出批量FBX  
+
+[fmt_RE_Motion_Rel.py](https://github.com/AniBullet/fmt_RE_MESH-Noesis-Plugin-BulletS/blob/main/fmt_RE_Motion_Rel.py)  
+Noesis 脚本，Rel：Release，指怪猎荒野正式版格式  
+（目前导入动画会丢失部分数据，待更新） 
+
+[fmt_RE_Motion_Rel_AutoLoad.py](https://github.com/AniBullet/fmt_RE_MESH-Noesis-Plugin-BulletS/blob/main/fmt_RE_Motion_Rel_AutoLoad.py)  
+同上，但是会自动加载所有动作，方便分离导出批量FBX 
+
   
 # 必要准备
 1.	Beta 游戏本体，因为正式版暂时没法完美导出正确动画  
@@ -36,9 +54,9 @@ https://github.com/dtlnor/MonsterHunterWildsModding/wiki/Tool-Collection
 ***
 # 简单步骤  
 ## 数据  
-1.	打开 ree-pak-rs.exe，选择绿色框内list，推荐暂用STM_Beta    
+1.	打开 ree-pak-rs.exe，选择绿色框内list，推荐暂用 STM_Beta（重要，不要选错了）    
  
-2.	把 fmt_RE_MESH 或 AutoLoadAll.py 脚本放到 Noesis 的插件目录（自行搜索）  
+2.	把 fmt_RE_Motion_OBT.py 或 xxx_AutoLoad.py 脚本放到 Noesis 的插件目录（自行搜索）  
 如: D:\Program Files\noesis\plugins\python  
 （AutoLoadAll版不弹二级设置窗口，加载第一个ALL动画，然后导出分离FBX）  
   
@@ -49,7 +67,7 @@ https://github.com/dtlnor/MonsterHunterWildsModding/wiki/Tool-Collection
 
 ## 模型  
 直接用blender插件：  
-RE-Asset-Library  
+[RE-Asset-Library  ](https://github.com/NSACloud/RE-Asset-Library)  
 注意设置好Assets路径  
 可以带预览选择导出模型  
 
