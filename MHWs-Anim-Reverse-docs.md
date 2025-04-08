@@ -4,7 +4,7 @@
 **资源均来源网络，任何风险请自行负责，自行承担。**  
 
 # 文件说明
-[BsReverseAnimTools.ms](https://github.com/AniBullet/fmt_RE_MESH-Noesis-Plugin-BulletS/blob/main/BsReverseAnimTools.ms)  
+[RE_AnimTools_BulletS.ms](https://github.com/AniBullet/MotionReverse/blob/main/ms/RE_AnimTools_BulletS.ms)   
 3dsMax 脚本，用来导入导出动画  
 
 [fmt_RE_Motion_OBT.py](https://github.com/AniBullet/fmt_RE_MESH-Noesis-Plugin-BulletS/blob/main/fmt_RE_Motion_OBT.py)  
