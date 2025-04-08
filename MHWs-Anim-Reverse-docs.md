@@ -25,6 +25,8 @@ Noesis 脚本，Rel：Release，指怪猎荒野正式版格式
 1.	Beta 游戏本体，因为正式版暂时没法完美导出正确动画  
 （太大了，没法提供，网上搜一下，或者试试下面链接）  
 https://dl.3dmgame.com/pc/141342.html  
+单独Motion下载:   
+https://www.alipan.com/s/CiQfCa5Sh8U  提取码: uk34  
   
 2.	ree-pak-rs 解析资源文件，自带list  
 https://github.com/eigeen/ree-pak-rs  
