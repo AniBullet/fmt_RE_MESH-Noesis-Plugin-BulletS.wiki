@@ -45,7 +45,8 @@ https://github.com/NSACloud/RE-Mesh-Editor
 https://github.com/NSACloud/RE-Chain-Editor   
   
 7.	max 脚本，修复帧率问题，支持直接导入查看或者转换导出动画fbx  
-https://github.com/AniBullet/fmt_RE_MESH-Noesis-Plugin-BulletS
+https://github.com/AniBullet/fmt_RE_MESH-Noesis-Plugin-BulletS  
+https://github.com/AniBullet/MotionReverse/blob/main/ms/RE_AnimTools_BulletS.ms  
 （py 和 ms）  
    
 
