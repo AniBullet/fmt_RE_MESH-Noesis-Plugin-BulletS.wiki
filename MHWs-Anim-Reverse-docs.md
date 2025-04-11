@@ -29,7 +29,7 @@ https://dl.3dmgame.com/pc/141342.html
 https://www.alipan.com/s/CiQfCa5Sh8U  提取码: uk34  
   
 2.	ree-pak-rs 解析资源文件，自带list  
-https://github.com/eigeen/ree-pak-rs  
+https://github.com/eigeen/ree-pak-rs/releases  
   
 3.	一个较高版本的 Blender（4.32或更高，不导模型可以不用）  
   
