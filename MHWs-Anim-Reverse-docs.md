@@ -62,7 +62,7 @@ https://github.com/dtlnor/MonsterHunterWildsModding/wiki/Tool-Collection
 （AutoLoadAll版不弹二级设置窗口，加载第一个ALL动画，然后导出分离FBX）  
   
 ## 动画
-3.	运行BsReverseAnimTools.ms 脚本，选择好目标游戏  
+3.	运行 [RE_AnimTools_BulletS.ms](https://github.com/AniBullet/MotionReverse/blob/main/ms/RE_AnimTools_BulletS.ms) 脚本，选择好目标游戏  
 4.	添加动画文件或者目录批量加载  
 5.	Import之后用最下方修复工具修复帧率  
 
