@@ -62,7 +62,7 @@ Resident Evil 2/3/4/7/8/9 Remake、Devil May Cry 5、Monster Hunter Rise/Sunbrea
 
 ## 动画
 3. 在 3dsMax 中运行 RE_AnimTools_BulletS.ms 脚本，选择目标游戏  
-4. 勾选「导入所有动画」则自动加载全部 clip，取消勾选则弹窗手动选择  
+4. 勾选「默认导入所有动画」则自动加载全部 clip，取消勾选则弹窗手动选择  
 5. 添加动画文件或目录批量加载  
 6. 如需修复帧率，使用面板最下方的修复工具  
 
