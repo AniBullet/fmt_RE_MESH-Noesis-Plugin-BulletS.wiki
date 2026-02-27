@@ -4,74 +4,75 @@
 **资源均来源网络，任何风险请自行负责，自行承担。**  
 
 # 文件说明
-[RE_AnimTools_BulletS.ms](https://github.com/AniBullet/MotionReverse/blob/main/ms/RE_AnimTools_BulletS.ms)   
-3dsMax 脚本，用来导入导出动画  
-
-[fmt_RE_Motion_OBT.py](https://github.com/AniBullet/fmt_RE_MESH-Noesis-Plugin-BulletS/blob/main/fmt_RE_Motion_OBT.py)  
-Noesis 脚本，OBT：Open Beta Test，指怪猎荒野公测版格式  
-  
-[fmt_RE_Motion_OBT_AutoLoad.py](https://github.com/AniBullet/fmt_RE_MESH-Noesis-Plugin-BulletS/blob/main/fmt_RE_Motion_OBT_AutoLoad.py)  
-同上，但是会自动加载所有动作，方便分离导出批量FBX  
 
 [fmt_RE_Motion_Rel.py](https://github.com/AniBullet/fmt_RE_MESH-Noesis-Plugin-BulletS/blob/main/fmt_RE_Motion_Rel.py)  
-Noesis 脚本，Rel：Release，指怪猎荒野正式版格式  
-（目前导入动画会丢失部分数据，待更新） 
+Noesis 插件脚本，支持 RE Engine 全系列游戏的模型/贴图/动画导入导出。  
+内置自动加载选项，无需再维护两个文件。
 
-[fmt_RE_Motion_Rel_AutoLoad.py](https://github.com/AniBullet/fmt_RE_MESH-Noesis-Plugin-BulletS/blob/main/fmt_RE_Motion_Rel_AutoLoad.py)  
-同上，但是会自动加载所有动作，方便分离导出批量FBX 
+[RE_AnimTools_BulletS.ms](https://github.com/AniBullet/BsKeyTools/blob/main/_BsKeyTools/Scripts/BsScriptHub/98_%E5%8A%A8%E4%BD%9C%E9%80%86%E5%90%91/RE_AnimTools_BulletS.ms)  
+3dsMax 脚本，支持调用 Noesis 导入导出动画、批量转换 FBX、修复帧率等。
 
-  
+### 自动加载全部动画 clip 的方式（三选一）
+
+| 方式 | 持久性 | 说明 |
+|------|--------|------|
+| Noesis 菜单 | 当前会话 | `Tools > RE Engine > Auto Load All Motions` 点击切换勾选 |
+| 脚本配置 | 永久 | 在 `fmt_RE_Motion_Rel.py` 头部设置 `bAutoLoadMotions = True` |
+| 命令行参数 | 单次调用 | Noesis 命令行传入 `-noprompt`（3dsMax 脚本已内置此选项） |
+| 批处理模式 | 单次调用 | Noesis 命令行传入 `-b` |
+
+### 支持游戏
+
+Resident Evil 2/3/4/7/8/9 Remake、Devil May Cry 5、Monster Hunter Rise/Sunbreak/Wilds/Stories 3、Street Fighter 6、Dragon's Dogma 2、Dead Rising DR、ExoPrimal、Apollo Justice AAT、Pragmata
+
 # 必要准备
-1.	Beta 游戏本体，因为正式版暂时没法完美导出正确动画  
-（太大了，没法提供，网上搜一下，或者试试下面链接）  
-https://dl.3dmgame.com/pc/141342.html  
-单独Motion下载:   
-https://www.alipan.com/s/CiQfCa5Sh8U  提取码: uk34  
-  
-2.	ree-pak-rs 解析资源文件，自带list  
-https://github.com/eigeen/ree-pak-rs/releases  
-  
-3.	一个较高版本的 Blender（4.32或更高，不导模型可以不用）  
-  
-4.	Noesis（最好用x64 版本，否则可能内存会不足）  
-https://richwhitehouse.com/index.php?content=inc_projects.php&showproject=91  
-  
-5.	导出动画的插件（Noesis用，个人自用修改版）   
-https://github.com/AniBullet/fmt_RE_MESH-Noesis-Plugin-BulletS   
-  
-6.	导入导出模型插件（Blender用）  
-https://github.com/NSACloud/RE-Asset-Library  
-https://github.com/NSACloud/RE-Mesh-Editor  
-https://github.com/NSACloud/RE-Chain-Editor   
-  
-7.	max 脚本，修复帧率问题，支持直接导入查看或者转换导出动画fbx  
-https://github.com/AniBullet/MotionReverse/blob/main/ms/RE_AnimTools_BulletS.ms    
-   
 
+1. **游戏资源**  
+解包后的动画文件（motlist 格式）
+
+2. **ree-pak-rs** — 解析资源文件，自带 list  
+[ree-pak-rs Releases](https://github.com/eigeen/ree-pak-rs/releases)  
+
+3. **Noesis**（推荐 x64 版本，避免内存不足）  
+[Noesis 官网下载](https://richwhitehouse.com/index.php?content=inc_projects.php&showproject=91)  
+
+4. **Noesis 动画插件**（个人修改版）  
+[fmt_RE_MESH-Noesis-Plugin-BulletS](https://github.com/AniBullet/fmt_RE_MESH-Noesis-Plugin-BulletS)  
+
+5. **Blender 模型插件**（不导模型可跳过，需 Blender 4.3+）  
+[RE-Asset-Library](https://github.com/NSACloud/RE-Asset-Library)  
+[RE-Mesh-Editor](https://github.com/NSACloud/RE-Mesh-Editor)  
+[RE-Chain-Editor](https://github.com/NSACloud/RE-Chain-Editor)  
+
+6. **3dsMax 脚本** — 导入查看 / 批量转换 FBX / 修复帧率  
+[BsKeyTools](https://github.com/AniBullet/BsKeyTools)  
+[RE_AnimTools_BulletS.ms](https://github.com/AniBullet/BsKeyTools/blob/main/_BsKeyTools/Scripts/BsScriptHub/98_%E5%8A%A8%E4%BD%9C%E9%80%86%E5%90%91/RE_AnimTools_BulletS.ms)  
 
 * 可能有用的链接  
-https://github.com/dtlnor/MonsterHunterWildsModding/wiki/Tool-Collection
+[MHWilds Modding Tool Collection](https://github.com/dtlnor/MonsterHunterWildsModding/wiki/Tool-Collection)
 
 ***
-# 简单步骤  
-## 数据  
-1.	打开 ree-pak-rs.exe，选择绿色框内list，推荐暂用 STM_Beta（重要，不要选错了）    
- 
-2.	把 fmt_RE_Motion_OBT.py 或 xxx_AutoLoad.py 脚本放到 Noesis 的插件目录（自行搜索）  
-如: D:\Program Files\noesis\plugins\python  
-（AutoLoadAll版不弹二级设置窗口，加载第一个ALL动画，然后导出分离FBX）  
-  
+# 简单步骤
+
+## 数据
+1. 打开 ree-pak-rs.exe，选择对应游戏的 list 进行解包
+
+2. 将 `fmt_RE_Motion_Rel.py` 放到 Noesis 插件目录  
+如: `D:\Program Files\noesis\plugins\python`  
+
 ## 动画
-3.	运行 [RE_AnimTools_BulletS.ms](https://github.com/AniBullet/MotionReverse/blob/main/ms/RE_AnimTools_BulletS.ms) 脚本，选择好目标游戏  
-4.	添加动画文件或者目录批量加载  
-5.	Import之后用最下方修复工具修复帧率  
+3. 在 3dsMax 中运行 RE_AnimTools_BulletS.ms 脚本，选择目标游戏  
+4. 勾选「导入所有动画」则自动加载全部 clip，取消勾选则弹窗手动选择  
+5. 添加动画文件或目录批量加载  
+6. 如需修复帧率，使用面板最下方的修复工具  
 
-## 模型  
-直接用blender插件：  
-[RE-Asset-Library  ](https://github.com/NSACloud/RE-Asset-Library)  
-注意设置好Assets路径  
-可以带预览选择导出模型  
+## 模型
+直接用 Blender 插件：  
+[RE-Asset-Library](https://github.com/NSACloud/RE-Asset-Library)  
+[RE-Mesh-Editor](https://github.com/NSACloud/RE-Mesh-Editor)  
+[RE-Chain-Editor](https://github.com/NSACloud/RE-Chain-Editor)  
+注意设置好 Assets 路径，可以带预览选择导出模型  
 
-## 重定向  
-BsRetargetTools 暂时只支持 biped 骨架，但是支持任意轴向。  
-BsKeyTools 里面也有集成，叫做 FBX 转 CS   
+## 重定向
+BsRetargetTools 暂时只支持 biped 骨架，但支持任意轴向。  
+BsKeyTools 里面也有集成，叫做 FBX 转 CS  
