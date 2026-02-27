@@ -12,7 +12,7 @@ Noesis 插件脚本，支持 RE Engine 全系列游戏的模型/贴图/动画导
 [RE_AnimTools_BulletS.ms](https://github.com/AniBullet/BsKeyTools/blob/main/_BsKeyTools/Scripts/BsScriptHub/98_%E5%8A%A8%E4%BD%9C%E9%80%86%E5%90%91/RE_AnimTools_BulletS.ms)  
 3dsMax 脚本，支持调用 Noesis 导入导出动画、批量转换 FBX、修复帧率等。
 
-### 自动加载全部动画 clip 的方式（三选一）
+### 自动加载全部动画
 
 | 方式 | 持久性 | 说明 |
 |------|--------|------|
