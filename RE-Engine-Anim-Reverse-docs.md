@@ -9,7 +9,7 @@
 Noesis 插件脚本，支持 RE Engine 全系列游戏的模型/贴图/动画导入导出。  
 内置自动加载选项，无需再维护两个文件。
 
-[RE_AnimTools_BulletS.ms](https://github.com/AniBullet/BsKeyTools/blob/main/_BsKeyTools/Scripts/BsScriptHub/98_%E5%8A%A8%E4%BD%9C%E9%80%86%E5%90%91/RE_AnimTools_BulletS.ms)  
+[RE_AnimTools_BulletS.ms](https://github.com/AniBullet/BsKeyTools/blob/dev/_BsKeyTools/Scripts/BsScriptHub/98_%E5%8A%A8%E4%BD%9C%E9%80%86%E5%90%91/RE_AnimTools_BulletS.ms)  
 3dsMax 脚本，支持调用 Noesis 导入导出动画、批量转换 FBX、修复帧率等。
 
 ### 自动加载全部动画
@@ -46,7 +46,7 @@ Resident Evil 2/3/4/7/8/9 Remake、Devil May Cry 5、Monster Hunter Rise/Sunbrea
 
 6. **3dsMax 脚本** — 导入查看 / 批量转换 FBX / 修复帧率  
 [BsKeyTools](https://github.com/AniBullet/BsKeyTools)  
-[RE_AnimTools_BulletS.ms](https://github.com/AniBullet/BsKeyTools/blob/main/_BsKeyTools/Scripts/BsScriptHub/98_%E5%8A%A8%E4%BD%9C%E9%80%86%E5%90%91/RE_AnimTools_BulletS.ms)  
+[RE_AnimTools_BulletS.ms](https://github.com/AniBullet/BsKeyTools/blob/dev/_BsKeyTools/Scripts/BsScriptHub/98_%E5%8A%A8%E4%BD%9C%E9%80%86%E5%90%91/RE_AnimTools_BulletS.ms)  
 
 * 可能有用的链接  
 [MHWilds Modding Tool Collection](https://github.com/dtlnor/MonsterHunterWildsModding/wiki/Tool-Collection)
