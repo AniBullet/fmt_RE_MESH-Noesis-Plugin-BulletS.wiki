@@ -32,6 +32,7 @@ Resident Evil 2/3/4/7/8/9 Remake、Devil May Cry 5、Monster Hunter Rise/Sunbrea
 
 2. **ree-pak-rs** — 解析资源文件，自带 list  
 [ree-pak-rs Releases](https://github.com/eigeen/ree-pak-rs/releases)  
+[ree-pak-gui](https://github.com/eigeen/ree-pak-gui)   
 
 3. **Noesis**（推荐 x64 版本，避免内存不足）  
 [Noesis 官网下载](https://richwhitehouse.com/index.php?content=inc_projects.php&showproject=91)  
